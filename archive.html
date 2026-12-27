@@ -48,6 +48,11 @@
         <!-- 768px~で表示 -->
         <ul class="nav nav-tabs d-none d-md-flex" id="myTab" role="tablist">
           <li class="nav-item" role="year">
+            <button class="btn btn-outline-light mx-1 mt-1" id="tab-2027" data-bs-toggle="tab"
+              data-bs-target="#tab-2027-pane" type="button" role="tab" aria-controls="tab-2027-pane"
+              aria-selected="false">2027</button>
+          </li>
+          <li class="nav-item" role="year">
             <button class="btn btn-outline-light active mx-1 mt-1" id="tab-2026" data-bs-toggle="tab"
               data-bs-target="#tab-2026-pane" type="button" role="tab" aria-controls="tab-2026-pane"
               aria-selected="true">2026</button>
@@ -86,6 +91,11 @@
         <!-- 576px~768pxで表示 -->
         <ul class="nav nav-tabs d-none d-sm-flex d-md-none" id="myTab" role="tablist">
           <li class="nav-item" role="year">
+            <button class="btn btn-outline-light mx-1 mt-1" id="tab-2027" data-bs-toggle="tab"
+              data-bs-target="#tab-2027-pane" type="button" role="tab" aria-controls="tab-2027-pane"
+              aria-selected="false">2027</button>
+          </li>
+          <li class="nav-item" role="year">
             <button class="btn btn-outline-light active mx-1 mt-1" id="tab-2026" data-bs-toggle="tab"
               data-bs-target="#tab-2026-pane" type="button" role="tab" aria-controls="tab-2026-pane"
               aria-selected="true">2026</button>
@@ -100,16 +110,16 @@
               data-bs-target="#tab-2024-pane" type="button" role="tab" aria-controls="tab-2024-pane"
               aria-selected="false">2024</button>
           </li>
-          <li class="nav-item" role="year">
-            <button class="btn btn-outline-light mx-1 mt-1" id="tab-2023" data-bs-toggle="tab"
-              data-bs-target="#tab-2023-pane" type="button" role="tab" aria-controls="tab-2023-pane"
-              aria-selected="false">2023</button>
-          </li>
           <li class="nav-item dropdown">
             <button class="btn btn-outline-light dropdown-toggle mx-1 mt-1" id="tab-the-other" data-bs-toggle="dropdown"
               data-bs-target="#tab-the-other-pane" type="button" role="tab" aria-controls="tab-the-other-pane"
-              aria-expanded="false">until 2022</button>
+              aria-expanded="false">until 2023</button>
             <ul class="dropdown-menu" style="min-width: 4rem; width: 5.5rem;">
+              <li class="nav-item" role="year">
+                <button class="btn btn-outline-light dropdown-item text-center" id="tab-2023" data-bs-toggle="tab"
+                  data-bs-target="#tab-2023-pane" type="button" role="tab" aria-controls="tab-2023-pane"
+                  aria-selected="false">2023</button>
+              </li>
               <li class="nav-item" role="year">
                 <button class="btn btn-outline-light dropdown-item text-center" id="tab-2022" data-bs-toggle="tab"
                   data-bs-target="#tab-2022-pane" type="button" role="tab" aria-controls="tab-2022-pane"
@@ -131,20 +141,25 @@
         <!-- ~576pxで表示 -->
         <ul class="nav nav-tabs d-sm-none" id="myTab" role="tablist">
           <li class="nav-item" role="year">
+            <button class="btn btn-outline-light mx-1 mt-1" id="tab-2027" data-bs-toggle="tab"
+              data-bs-target="#tab-2027-pane" type="button" role="tab" aria-controls="tab-2027-pane"
+              aria-selected="false">2027</button>
+          </li>
+          <li class="nav-item" role="year">
             <button class="btn btn-outline-light active mx-1 mt-1" id="tab-2026" data-bs-toggle="tab"
               data-bs-target="#tab-2026-pane" type="button" role="tab" aria-controls="tab-2026-pane"
               aria-selected="true">2026</button>
           </li>
-          <li class="nav-item" role="year">
-            <button class="btn btn-outline-light mx-1 mt-1" id="tab-2025" data-bs-toggle="tab"
-              data-bs-target="#tab-2025-pane" type="button" role="tab" aria-controls="tab-2025-pane"
-              aria-selected="false">2025</button>
-          </li>
           <li class="nav-item dropdown">
             <button class="btn btn-outline-light dropdown-toggle mx-1 mt-1" id="tab-the-other" data-bs-toggle="dropdown"
               data-bs-target="#tab-the-other-pane" type="button" role="tab" aria-controls="tab-the-other-pane"
-              aria-expanded="false">until 2024</button>
+              aria-expanded="false">until 2025</button>
             <ul class="dropdown-menu" style="min-width: 4rem; width: 5.5rem;">
+              <li class="nav-item" role="year">
+                <button class="btn btn-outline-light dropdown-item text-center" id="tab-2025" data-bs-toggle="tab"
+                  data-bs-target="#tab-2025-pane" type="button" role="tab" aria-controls="tab-2025-pane"
+                  aria-selected="false">2025</button>
+              </li>
               <li class="nav-item" role="year">
                 <button class="btn btn-outline-light dropdown-item text-center" id="tab-2024" data-bs-toggle="tab"
                   data-bs-target="#tab-2024-pane" type="button" role="tab" aria-controls="tab-2024-pane"
@@ -175,6 +190,9 @@
         </ul>
 
         <div class="tab-content" id="myTabContent">
+          <div class="tab-pane fade" id="tab-2027-pane" role="tabpanel" aria-labelledby="tab-2027" tabindex="0">
+            <script>IncludePage("./", "component/archive/", "2027", false);</script>
+          </div>
           <div class="tab-pane fade show active" id="tab-2026-pane" role="tabpanel" aria-labelledby="tab-2026"
             tabindex="0">
             <script>IncludePage("./", "component/archive/", "2026", false);</script>
